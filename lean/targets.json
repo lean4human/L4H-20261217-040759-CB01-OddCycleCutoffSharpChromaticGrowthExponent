@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-040759-CB01-OddCycleCutoffSharpChromaticGrowthExponent",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d24af920ad1834da6001b70474fc694cdb71c7432d55f7c695010ab71e01a774",
+      "source": {
+        "revision": "3a5e6c7a5789e3e1c8381fb11714ceed956112d3",
+        "path": "README.md",
+        "sha256": "90b0d4bdc8e895ae3cea4c4b434d249304288593beedef33d4a2fd45c3bed8d9",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems 626, commentary after the odd-cutoff upper bound. Formal Conjectures, lines 154 to 163 of the fixed problem file.",
+        "prior_credit": "T. F. Bloom’s Erdős Problems index attributes the conjectured sharpness to Erdős. This entry adopts its fixed interpretation in Formal Conjectures. Erdős’s 1969 paper gives the positive lower estimate in equation (10) and the odd-cutoff upper bound in equation (12). Its equation (13) conjectures a stronger lower bound, separately recorded in Lean4Human F55D."
+      },
+      "reading": {
+        "en": {
+          "statement": "The conjecture is that for every odd natural number $m$ the following limit holds.\n\n$$\\lim_{n\\to\\infty}\\frac{\\log h^{(m)}(n)}{\\log n}=\\frac{2}{m+1}.$$\n\nFor each odd $m$ at least three, equation (10) in Erdős’s 1969 paper gives a positive lower bound on the lower limit, and equation (12) bounds the upper limit by the proposed exponent. The case $m=1$ follows from $h^{(1)}(n)=n$. Thus the known bounds give\n\n$$0<\\liminf_{n\\to\\infty}\\frac{\\log h^{(m)}(n)}{\\log n}\\le \\limsup_{n\\to\\infty}\\frac{\\log h^{(m)}(n)}{\\log n}\\le \\frac{2}{m+1}.$$\n\nTo establish the conjecture for all odd cutoffs, the lower limit must attain the proposed exponent. In the notation above, the paper’s equation (13) proposes the stronger bound recorded as Lean4Human F55D. For each fixed integer $\\ell\\ge 1$, there should be constants $c_3,c_4>0$ such that for all sufficiently large $n$,\n\n$$h^{(2\\ell+1)}(n)>\\frac{c_4\\, n^{1/(\\ell+1)}}{(\\log n)^{c_3}}.$$\n\nTogether with equation (12) and the case $m=1$, this would imply the conjecture above. The limit alone allows losses such as a factor of $\\exp(\\sqrt{\\log n})$ in the denominator, which grows faster than every fixed power of $\\log n$.",
+          "title": "Sharp chromatic growth exponent for odd cycle-length cutoffs (Erdős Problem 626)",
+          "value": "The statement fixes the exponent of the maximum possible chromatic number at every odd cycle-length cutoff while leaving finer logarithmic factors open."
+        },
+        "zh": {
+          "statement": "猜想对每个奇数自然数 $m$，下列极限等式都成立。\n\n$$\\lim_{n\\to\\infty}\\frac{\\log h^{(m)}(n)}{\\log n}=\\frac{2}{m+1}.$$\n\n对每个至少为三的奇数 $m$，Erdős 的 1969 年论文中的式（10）给出下极限的正下界，式（12）则表明上极限至多为猜想中的指数。$m=1$ 的情形由 $h^{(1)}(n)=n$ 直接得到。因此，已知界给出\n\n$$0<\\liminf_{n\\to\\infty}\\frac{\\log h^{(m)}(n)}{\\log n}\\le \\limsup_{n\\to\\infty}\\frac{\\log h^{(m)}(n)}{\\log n}\\le \\frac{2}{m+1}.$$\n\n要证明所有奇数阈值的猜想，还需证明下极限达到所猜测的指数。用上面的记号重述，论文的式（13）提出了更强的下界，对应 Lean4Human 的 F55D。对每个固定整数 $\\ell\\ge 1$，猜想存在常数 $c_3,c_4>0$，使得对所有充分大的 $n$，\n\n$$h^{(2\\ell+1)}(n)>\\frac{c_4\\, n^{1/(\\ell+1)}}{(\\log n)^{c_3}}.$$\n\n这个下界与式（12）以及 $m=1$ 的情形合起来可推出上面的猜想。仅凭极限等式仍允许分母出现 $\\exp(\\sqrt{\\log n})$ 这样的损失因子，其增长快于 $\\log n$ 的任何固定次幂。",
+          "title": "禁圈长度上限为奇数时最大色数的精确增长指数（埃尔德什第 626 题）",
+          "value": "该命题确定每个奇数禁圈阈值下最大色数应有的增长指数，同时保留更细的对数因子问题。"
+        }
+      }
+    }
+  }
 }
